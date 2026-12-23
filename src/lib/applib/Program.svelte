@@ -132,7 +132,7 @@
         box-shadow: inset 10px 10px 12px -4px rgba(255,255,255,0.62);
     }
     button:active{
-        box-shadow: inset 10px 10px 12px -4px rgba(0, 0, 0, 0.32);;
+        box-shadow: inset 10px 10px 12px -4px rgba(0, 0, 0, 0.32);
     }
     .close{
         background-color: rgb(227, 91, 58);

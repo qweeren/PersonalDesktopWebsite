@@ -23,7 +23,7 @@
         -webkit-box-shadow: inset -6px 7px 34px 0px rgba(0,0,0,0.75);
         -moz-box-shadow: inset -6px 7px 34px 0px rgba(0,0,0,0.75);
         box-shadow: inset -6px 7px 34px 0px rgba(0,0,0,0.75),
-                    4px 0px 8px -4px rgba(139, 189, 255, 0.75);;
+                    4px 0px 8px -4px rgba(139, 189, 255, 0.75);
         transition-duration: 0.2s;
     }
     button:hover:not(:has(*:hover)){
